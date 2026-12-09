@@ -430,6 +430,13 @@ section[id] {
   color: var(--oak-on-dark);
 }
 
+.hero-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1.25rem;
+}
+
 /* Eyebrow and sections */
 
 .eyebrow {
@@ -886,6 +893,10 @@ address {
   }
 
   .hero-actions {
+    justify-content: flex-start;
+  }
+
+  .hero-social {
     justify-content: flex-start;
   }
 
