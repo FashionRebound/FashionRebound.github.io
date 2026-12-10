@@ -220,20 +220,15 @@
         </div>
 
         <!-- LATEST NEWS POST: edit date, text, link and image below -->
-        <article class="news-card">
-          <a class="news-media" href="https://www.facebook.com/reel/1842478403339368/" target="_blank" rel="noopener" aria-label="Watch the reel on Facebook (opens in a new tab)">
-            <img src="images/news/latest.jpg" width="720" height="960" alt="A blue denim jacket on a black hanger on a clothing rack in the shop." loading="lazy" decoding="async">
-            <span class="news-play" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg>
-            </span>
-          </a>
+        <!-- Text-only card (no image). To show a photo, use class="news-card" (drop news-card--text) and put an
+             <a class="news-media" href="..."><img src="images/news/latest.jpg" ...></a> before news-body. -->
+        <article class="news-card news-card--text">
           <div class="news-body">
-            <p class="news-date"><time datetime="2026-12-10">10 December 2026</time></p>
-            <p class="news-text">New items in store</p>
+            <p class="news-date"><time datetime="2026-12-10T13:10">10 December 2026</time></p>
+            <p class="news-text">Can't decide on a gift ??</p>
             <div class="news-actions">
-              <a class="btn btn-dark" href="https://www.facebook.com/reel/1842478403339368/" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg>
-                Watch on Facebook
+              <a class="btn btn-dark" href="https://www.facebook.com/permalink.php?story_fbid=pfbid02v5UMYo3vtfnKJC29SN6EkqLfKx42KCen7br7Yq3aXYvKymUNozJhx2DiCx5cN6Hl&amp;id=61552970070860" target="_blank" rel="noopener">
+                View on Facebook
                 <span class="sr-only">(opens in a new tab)</span>
               </a>
               <a class="news-more" href="https://www.facebook.com/people/Fashion-Rebound/61552970070860/" target="_blank" rel="noopener">
