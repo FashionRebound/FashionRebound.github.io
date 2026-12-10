@@ -1672,3 +1672,53 @@ html.lightbox-open body {
     gap: 1.5rem 1rem;
   }
 }
+
+/* QR code in the Find us (contact) section */
+.visit-qr {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.25rem;
+  margin-top: 0.35rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.visit-qr img {
+  display: block;
+  width: 200px;
+  height: auto;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.visit-qr-caption {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.visit-qr-download {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 0.25rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-underline-offset: 0.2em;
+}
+
+.visit-qr-download:hover {
+  color: var(--oak);
+}
+
+@media (min-width: 800px) {
+  .visit-qr {
+    flex-wrap: nowrap;
+  }
+}
