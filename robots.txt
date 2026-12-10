@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fashionrebound.nz/sitemap.xml
+Sitemap: https://fashionrebound.github.io/sitemap.xml
