@@ -177,8 +177,8 @@ section[id] {
   width: 2.75rem;
   height: 2.75rem;
   object-fit: cover;
-  border-radius: 0.4rem;
-  box-shadow: 0 0 0 1px rgba(22, 21, 19, 0.16);
+  border-radius: 50%;
+  background: #000;
 }
 
 .brand span {
@@ -369,8 +369,9 @@ section[id] {
 .hero-logo {
   width: 7.25rem;
   height: auto;
-  border-radius: 0.45rem;
-  box-shadow: 0 0 0 1px rgba(246, 241, 230, 0.28);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #000;
 }
 
 .hero h1 {
@@ -782,8 +783,8 @@ address {
   width: 3.25rem;
   height: 3.25rem;
   object-fit: cover;
-  border-radius: 0.4rem;
-  box-shadow: 0 0 0 1px rgba(246, 241, 230, 0.28);
+  border-radius: 50%;
+  background: #000;
 }
 
 .footer-tag {
