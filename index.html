@@ -116,7 +116,6 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" class="site-nav" aria-label="Primary">
         <ul>
-          <li><a href="#raffle">Special</a></li>
           <li><a href="#news">Latest news</a></li>
           <li><a href="#stock">What we stock</a></li>
           <li><a href="#gallery">Gallery</a></li>
@@ -174,35 +173,6 @@
       </div>
     </section>
 
-    <!-- Seasonal: Christmas hamper raffle. Remove this section (and its nav link) after Christmas. -->
-    <section class="section special" id="raffle" aria-labelledby="raffle-heading">
-      <div class="wrap special-layout">
-        <div class="special-copy">
-          <p class="special-badge"><span aria-hidden="true">&#10052;</span> Special</p>
-          <h2 id="raffle-heading">Christmas hamper raffle</h2>
-          <p class="lede">Our Christmas hamper raffle is in store now. The hamper is valued at <strong>$250</strong> and is full of bubbles and festive goodies. Tickets are <strong>$5</strong> each, there are only <strong>70 tickets</strong>, and there are still tickets left.</p>
-          <p>It's a raffle for a great cause. The money buys small gifts to put under Christmas trees for families who can't afford them this year. If you know a family who'd be grateful for a small gift or two, pop into the shop and tell us about them, so we can get a gift to them before Christmas.</p>
-          <div class="special-enter">
-            <h3>How to enter</h3>
-            <p>Pop into the shop at Shop 17e, Bishopdale Court, Farrington Ave, or call <a class="nowrap" href="tel:+64277640263">027 764 0263</a>.</p>
-          </div>
-          <p class="special-updates">For updates, see our <a href="https://www.facebook.com/people/Fashion-Rebound/61552970070860/" target="_blank" rel="noopener noreferrer">Facebook page<span class="sr-only"> (opens in a new tab)</span></a>.</p>
-        </div>
-        <ul class="special-photos">
-            <li>
-              <a class="gallery-item special-photo" href="images/gallery/xmas-raffle-hamper.jpg" data-full="images/gallery/xmas-raffle-hamper.jpg" data-full-width="900" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/xmas-raffle-hamper.jpg" srcset="images/gallery/xmas-raffle-hamper-thumb.jpg 450w, images/gallery/xmas-raffle-hamper.jpg 900w" sizes="(min-width: 900px) 22rem, (min-width: 600px) 45vw, 90vw" alt="The Christmas raffle hamper, wrapped in clear cellophane with a red ribbon, sitting in a festive Christmas gift box." width="900" height="1200" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item special-photo" href="images/gallery/xmas-raffle-sign.jpg" data-full="images/gallery/xmas-raffle-sign.jpg" data-full-width="900" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/xmas-raffle-sign.jpg" srcset="images/gallery/xmas-raffle-sign-thumb.jpg 450w, images/gallery/xmas-raffle-sign.jpg 900w" sizes="(min-width: 900px) 22rem, (min-width: 600px) 45vw, 90vw" alt="A handwritten yellow starburst sign on the counter reading: Xmas raffle, $5 per ticket, 70 tickets, $250 value, on sale." width="900" height="1200" loading="lazy" decoding="async">
-              </a>
-            </li>
-        </ul>
-      </div>
-    </section>
-    <!-- End seasonal: Christmas hamper raffle. -->
 
     <!-- Latest news: a static card showing the latest Facebook post. John updates it by hand. -->
     <section class="section news" id="news" aria-labelledby="news-heading">
@@ -213,13 +183,19 @@
         </div>
 
         <!-- LATEST NEWS POST: featured post. Edit date, text and link below. -->
-        <article class="news-card news-card--text news-featured">
+        <article class="news-card news-featured">
+          <a class="news-media" href="https://www.facebook.com/reel/1839250697321376/" target="_blank" rel="noopener" aria-label="Watch the latest reel on Facebook (opens in a new tab)">
+            <img src="images/news/featured.jpg" width="720" height="960" alt="A mannequin wearing a straw hat with a black band, a black off-the-shoulder top and a white tiered skirt." loading="lazy" decoding="async">
+            <span class="news-play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg>
+            </span>
+          </a>
           <div class="news-body">
-            <p class="news-date"><time datetime="2026-12-10T13:10">10 December 2026</time></p>
-            <p class="news-text">Can’t decide on a gift ??</p>
+            <p class="news-date"><time datetime="2026-12-17T09:37">17 December 2026</time></p>
             <div class="news-actions">
-              <a class="btn btn-dark" href="https://www.facebook.com/permalink.php?story_fbid=pfbid02v5UMYo3vtfnKJC29SN6EkqLfKx42KCen7br7Yq3aXYvKymUNozJhx2DiCx5cN6Hl&amp;id=61552970070860" target="_blank" rel="noopener">
-                View on Facebook
+              <a class="btn btn-dark" href="https://www.facebook.com/reel/1839250697321376/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg>
+                Watch on Facebook
                 <span class="sr-only">(opens in a new tab)</span>
               </a>
             </div>
@@ -230,19 +206,40 @@
         <!-- LATEST NEWS GRID: one <a class="news-tile"> per post, newest first. Images go in images/news/ (600x800). -->
         <ul class="news-grid">
           <li>
+            <a class="news-tile" href="https://www.facebook.com/permalink.php?story_fbid=pfbid02BcCGGC9aFR96rTGBMnvPMUYmXt1J9b9LdLZ8Z9TCYuA1ikh7mE8Ppq2pqPTtrZZtl&amp;id=61552970070860" target="_blank" rel="noopener">
+              <span class="news-tile-media">
+                <img src="images/news/12.jpg" width="600" height="800" alt="A blue Christmas shirt printed with Santa in a sleigh pulled by reindeer, worn with jeans on a mannequin." loading="lazy" decoding="async">
+              </span>
+              <span class="news-tile-date"><time datetime="2026-12-17T09:36">17 December 2026</time></span>
+              <span class="news-tile-text">Revitalise your summer wardrobe with these fresh designer finds! ✨ From high-end labels…</span>
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
             <a class="news-tile" href="https://www.facebook.com/reel/1844411050015969/" target="_blank" rel="noopener">
               <span class="news-tile-media">
-                <img src="images/news/02.jpg" width="600" height="800" alt="Band T-shirts hanging on a white wall in the shop." loading="lazy" decoding="async">
+                <img src="images/news/13.jpg" width="600" height="800" alt="Band T-shirts hanging on a white wall in the shop." loading="lazy" decoding="async">
                 <span class="news-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg></span>
               </span>
+              <span class="news-tile-date"><time datetime="2026-12-10T13:00">10 December 2026</time></span>
               <span class="sr-only">Facebook reel</span>
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
+            <a class="news-tile" href="https://www.facebook.com/permalink.php?story_fbid=pfbid02tuPfNLdo68PWwETraBCjWDN112j43zqMHUU5mb3nc8kc9iWhQ4wqKAr4u4AXCGXCl&amp;id=61552970070860" target="_blank" rel="noopener">
+              <span class="news-tile-media">
+                <img src="images/news/14.jpg" width="600" height="800" alt="A black Stranger Things T-shirt laid out with vinyl records and colourful album covers." loading="lazy" decoding="async">
+              </span>
+              <span class="news-tile-date"><time datetime="2026-12-10T12:58">10 December 2026</time></span>
+              <span class="news-tile-text">Yes I can’t believe I’m selling my music tee collection . But there’s too many now…</span>
               <span class="sr-only">(opens in a new tab)</span>
             </a>
           </li>
           <li>
             <a class="news-tile" href="https://www.facebook.com/reel/1842478403339368/" target="_blank" rel="noopener">
               <span class="news-tile-media">
-                <img src="images/news/03.jpg" width="600" height="800" alt="A blue denim jacket on a hanger on a clothing rack." loading="lazy" decoding="async">
+                <img src="images/news/15.jpg" width="600" height="800" alt="A blue denim jacket on a hanger on a clothing rack." loading="lazy" decoding="async">
                 <span class="news-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg></span>
               </span>
               <span class="news-tile-date"><time datetime="2026-12-10T11:51">10 December 2026</time></span>
@@ -253,9 +250,10 @@
           <li>
             <a class="news-tile" href="https://www.facebook.com/reel/1198889225928252/" target="_blank" rel="noopener">
               <span class="news-tile-media">
-                <img src="images/news/04.jpg" width="600" height="800" alt="Merry Christmas graphic with the words New arrivals in store." loading="lazy" decoding="async">
+                <img src="images/news/16.jpg" width="600" height="800" alt="Merry Christmas graphic with the words New arrivals in store." loading="lazy" decoding="async">
                 <span class="news-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg></span>
               </span>
+              <span class="news-tile-date"><time datetime="2026-12-10T11:47">10 December 2026</time></span>
               <span class="sr-only">Facebook reel</span>
               <span class="sr-only">(opens in a new tab)</span>
             </a>
@@ -263,19 +261,10 @@
           <li>
             <a class="news-tile" href="https://www.facebook.com/reel/1502615115074218/" target="_blank" rel="noopener">
               <span class="news-tile-media">
-                <img src="images/news/05.jpg" width="600" height="800" alt="A black slip dress on a mannequin." loading="lazy" decoding="async">
+                <img src="images/news/17.jpg" width="600" height="800" alt="A black slip dress on a mannequin." loading="lazy" decoding="async">
                 <span class="news-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg></span>
               </span>
-              <span class="sr-only">Facebook reel</span>
-              <span class="sr-only">(opens in a new tab)</span>
-            </a>
-          </li>
-          <li>
-            <a class="news-tile" href="https://www.facebook.com/reel/2690242291417874/" target="_blank" rel="noopener">
-              <span class="news-tile-media">
-                <img src="images/news/06.jpg" width="600" height="800" alt="A Christmas hamper wrapped in cellophane with a red ribbon." loading="lazy" decoding="async">
-                <span class="news-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg></span>
-              </span>
+              <span class="news-tile-date"><time datetime="2026-12-03T11:29">3 December 2026</time></span>
               <span class="sr-only">Facebook reel</span>
               <span class="sr-only">(opens in a new tab)</span>
             </a>
@@ -283,19 +272,31 @@
           <li>
             <a class="news-tile" href="https://www.facebook.com/reel/1163630619493377/" target="_blank" rel="noopener">
               <span class="news-tile-media">
-                <img src="images/news/07.jpg" width="600" height="800" alt="Shoes and handbags on a white display table." loading="lazy" decoding="async">
+                <img src="images/news/19.jpg" width="600" height="800" alt="Shoes and handbags on a white display table." loading="lazy" decoding="async">
                 <span class="news-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg></span>
               </span>
+              <span class="news-tile-date"><time datetime="2026-11-21T08:03">21 November 2026</time></span>
               <span class="news-tile-text">#Op shops #thrifting #thriftfinds #thriftstorefinds</span>
+              <span class="sr-only">(opens in a new tab)</span>
+            </a>
+          </li>
+          <li>
+            <a class="news-tile" href="https://www.facebook.com/permalink.php?story_fbid=pfbid034nxnRWs33ZRShMKnoWudNKMULYH8NxYjBgqj8Kip9QQZRmAiWTQMEbBDkvi6V68Jl&amp;id=61552970070860" target="_blank" rel="noopener">
+              <span class="news-tile-media">
+                <img src="images/news/20.jpg" width="600" height="800" alt="Racks of colourful clothing by the shop window, with a Fashion Rebound sign in front." loading="lazy" decoding="async">
+              </span>
+              <span class="news-tile-date"><time datetime="2026-11-21T08:01">21 November 2026</time></span>
+              <span class="news-tile-text">A little peek at fashion Rebound</span>
               <span class="sr-only">(opens in a new tab)</span>
             </a>
           </li>
           <li>
             <a class="news-tile" href="https://www.facebook.com/reel/1430649242471127/" target="_blank" rel="noopener">
               <span class="news-tile-media">
-                <img src="images/news/08.jpg" width="600" height="800" alt="A rack of men&#x27;s shirts." loading="lazy" decoding="async">
+                <img src="images/news/21.jpg" width="600" height="800" alt="A rack of men&#x27;s shirts." loading="lazy" decoding="async">
                 <span class="news-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg></span>
               </span>
+              <span class="news-tile-date"><time datetime="2026-11-11T10:41">11 November 2026</time></span>
               <span class="sr-only">Facebook reel</span>
               <span class="sr-only">(opens in a new tab)</span>
             </a>
@@ -303,30 +304,11 @@
           <li>
             <a class="news-tile" href="https://www.facebook.com/reel/1136002776028839/" target="_blank" rel="noopener">
               <span class="news-tile-media">
-                <img src="images/news/09.jpg" width="600" height="800" alt="A black and white patterned shirt on a rack." loading="lazy" decoding="async">
+                <img src="images/news/22.jpg" width="600" height="800" alt="A black and white patterned shirt on a rack." loading="lazy" decoding="async">
                 <span class="news-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg></span>
               </span>
+              <span class="news-tile-date"><time datetime="2026-11-03T09:31">3 November 2026</time></span>
               <span class="sr-only">Facebook reel</span>
-              <span class="sr-only">(opens in a new tab)</span>
-            </a>
-          </li>
-          <li>
-            <a class="news-tile" href="https://www.facebook.com/reel/1129050732954122/" target="_blank" rel="noopener">
-              <span class="news-tile-media">
-                <img src="images/news/10.jpg" width="600" height="800" alt="Gold glitter balloons." loading="lazy" decoding="async">
-                <span class="news-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg></span>
-              </span>
-              <span class="news-tile-text">Happy birthday fashion rebound . 3 yrs this week and 1 yr in the current…</span>
-              <span class="sr-only">(opens in a new tab)</span>
-            </a>
-          </li>
-          <li>
-            <a class="news-tile" href="https://www.facebook.com/reel/28898562436468792/" target="_blank" rel="noopener">
-              <span class="news-tile-media">
-                <img src="images/news/11.jpg" width="600" height="800" alt="Close-up of denim shorts." loading="lazy" decoding="async">
-                <span class="news-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.6.9l10.6-6.8c.6-.4.6-1.4 0-1.8L9.6 4.3C8.9 3.9 8 4.4 8 5.2Z"/></svg></span>
-              </span>
-              <span class="news-tile-text">Just for the guys , baggies in store now . Loads of shorts all styles…</span>
               <span class="sr-only">(opens in a new tab)</span>
             </a>
           </li>
@@ -396,6 +378,81 @@
           <p class="lede">Check out the latest beautiful stock. Tap a photo to see it larger.</p>
         </div>
         <div class="gallery-group">
+          <p class="gallery-label">Fresh designer finds · 17 Dec</p>
+          <ul class="gallery-grid">
+            <li>
+              <a class="gallery-item" href="images/gallery/patterned-shirt-light-jeans.jpg" data-full="images/gallery/patterned-shirt-light-jeans.jpg" data-full-width="435" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/patterned-shirt-light-jeans-thumb.jpg" alt="A blue Christmas button-up shirt printed with Santa in a sleigh pulled by reindeer, worn with light blue jeans on a mannequin." width="218" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+            <li>
+              <a class="gallery-item" href="images/gallery/yellow-floral-crop-top-yellow-skirt.jpg" data-full="images/gallery/yellow-floral-crop-top-yellow-skirt.jpg" data-full-width="565" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/yellow-floral-crop-top-yellow-skirt-thumb.jpg" alt="A yellow floral crop top with tie shoulder straps and a matching yellow skirt on a mannequin." width="282" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+            <li>
+              <a class="gallery-item" href="images/gallery/white-wrap-top-yellow-skirt.jpg" data-full="images/gallery/white-wrap-top-yellow-skirt.jpg" data-full-width="473" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/white-wrap-top-yellow-skirt-thumb.jpg" alt="A white sleeveless wrap top with a yellow tiered skirt on a mannequin." width="236" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+            <li>
+              <a class="gallery-item" href="images/gallery/black-off-shoulder-top-straw-hat-white-skirt.jpg" data-full="images/gallery/black-off-shoulder-top-straw-hat-white-skirt.jpg" data-full-width="595" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/black-off-shoulder-top-straw-hat-white-skirt-thumb.jpg" alt="A mannequin wearing a straw hat with a black band, a black off-the-shoulder top and a white tiered skirt." width="298" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+            <li>
+              <a class="gallery-item" href="images/gallery/distressed-denim-overall-shorts-straw-hat.jpg" data-full="images/gallery/distressed-denim-overall-shorts-straw-hat.jpg" data-full-width="621" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/distressed-denim-overall-shorts-straw-hat-thumb.jpg" alt="Distressed denim overall shorts with a straw hat and a blue top on a mannequin." width="310" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+            <li>
+              <a class="gallery-item" href="images/gallery/peach-orange-tie-front-dress.jpg" data-full="images/gallery/peach-orange-tie-front-dress.jpg" data-full-width="567" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/peach-orange-tie-front-dress-thumb.jpg" alt="A peach-orange tie-front dress on a mannequin, with a long pendant necklace and sandals below." width="284" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+            <li>
+              <a class="gallery-item" href="images/gallery/grey-sparkle-wrap-dress.jpg" data-full="images/gallery/grey-sparkle-wrap-dress.jpg" data-full-width="667" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/grey-sparkle-wrap-dress-thumb.jpg" alt="A grey sparkly wrap dress with long sleeves on a mannequin, with a beaded necklace and black strappy heels." width="334" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+            <li>
+              <a class="gallery-item" href="images/gallery/silver-rhinestone-clutch-accessories.jpg" data-full="images/gallery/silver-rhinestone-clutch-accessories.jpg" data-full-width="994" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/silver-rhinestone-clutch-accessories-thumb.jpg" alt="A silver rhinestone clutch laid out with sunglasses, a belt, a pearl bracelet, a watch and other accessories." width="497" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+            <li>
+              <a class="gallery-item" href="images/gallery/orange-strappy-heeled-sandals.jpg" data-full="images/gallery/orange-strappy-heeled-sandals.jpg" data-full-width="736" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/orange-strappy-heeled-sandals-thumb.jpg" alt="A pair of bright orange strappy heeled sandals." width="368" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+            <li>
+              <a class="gallery-item" href="images/gallery/straw-sun-visor-lime-purse-gold-necklace.jpg" data-full="images/gallery/straw-sun-visor-lime-purse-gold-necklace.jpg" data-full-width="662" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/straw-sun-visor-lime-purse-gold-necklace-thumb.jpg" alt="A straw sun visor laid out with a lime green purse, tortoiseshell sunglasses, a chunky gold chain necklace and bracelets." width="331" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+            <li>
+              <a class="gallery-item" href="images/gallery/retro-pattern-dress-orange-sandals.jpg" data-full="images/gallery/retro-pattern-dress-orange-sandals.jpg" data-full-width="633" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/retro-pattern-dress-orange-sandals-thumb.jpg" alt="A sleeveless dress with a bold retro pattern in orange, green, yellow and black, with a white cap and orange sandals." width="316" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="gallery-group">
+          <p class="gallery-label">Music tee collection · 10 Dec</p>
+          <ul class="gallery-grid">
+            <li>
+              <a class="gallery-item" href="images/gallery/band-t-shirts-wall-display.jpg" data-full="images/gallery/band-t-shirts-wall-display.jpg" data-full-width="1285" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/band-t-shirts-wall-display-thumb.jpg" alt="A wall display of band T-shirts with framed pictures." width="642" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+            <li>
+              <a class="gallery-item" href="images/gallery/stranger-things-tee-vinyl-records.jpg" data-full="images/gallery/stranger-things-tee-vinyl-records.jpg" data-full-width="807" data-full-height="1200" aria-haspopup="dialog">
+                <img src="images/gallery/stranger-things-tee-vinyl-records-thumb.jpg" alt="A black Stranger Things T-shirt laid out with vinyl records and colourful album covers." width="404" height="600" loading="lazy" decoding="async">
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="gallery-group">
           <p class="gallery-label">New summer stock · 3 Dec</p>
           <ul class="gallery-grid">
             <li>
@@ -416,76 +473,6 @@
             <li>
               <a class="gallery-item" href="images/gallery/silver-glitter-platform-heels-jewellery.jpg" data-full="images/gallery/silver-glitter-platform-heels-jewellery.jpg" data-full-width="993" data-full-height="1200" aria-haspopup="dialog">
                 <img src="images/gallery/silver-glitter-platform-heels-jewellery-thumb.jpg" alt="Silver glitter platform heels with silver jewellery, including a boxed heart pendant set, a charm bracelet and earrings." width="497" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/gold-glitter-slingback-heels.jpg" data-full="images/gallery/gold-glitter-slingback-heels.jpg" data-full-width="835" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/gold-glitter-slingback-heels-thumb.jpg" alt="Gold glitter slingback heels with a pointed toe and a patterned upper." width="418" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/pink-floral-summer-dress.jpg" data-full="images/gallery/pink-floral-summer-dress.jpg" data-full-width="621" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/pink-floral-summer-dress-thumb.jpg" alt="Pink summer dress with a white floral print and thin straps on a mannequin, with a pink handbag and white sunglasses." width="311" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/pink-handbag-white-sunglasses-jewellery.jpg" data-full="images/gallery/pink-handbag-white-sunglasses-jewellery.jpg" data-full-width="977" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/pink-handbag-white-sunglasses-jewellery-thumb.jpg" alt="Pink handbag with white-framed sunglasses, silver bangles, large silver flower earrings and other jewellery." width="489" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/backless-top-chain-straps.jpg" data-full="images/gallery/backless-top-chain-straps.jpg" data-full-width="1059" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/backless-top-chain-straps-thumb.jpg" alt="Back view of a black backless top with sparkling chain straps criss-crossing the back." width="530" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/black-sleeveless-dress.jpg" data-full="images/gallery/black-sleeveless-dress.jpg" data-full-width="635" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/black-sleeveless-dress-thumb.jpg" alt="Black sleeveless dress with sparkly thin straps on a mannequin, with layered necklaces and a small silver bag." width="318" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div class="gallery-group">
-          <p class="gallery-label">A little peek · 21 Nov</p>
-          <ul class="gallery-grid">
-            <li>
-              <a class="gallery-item" href="images/gallery/store-racks-colourful-clothing.jpg" data-full="images/gallery/store-racks-colourful-clothing.jpg" data-full-width="900" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/store-racks-colourful-clothing-thumb.jpg" alt="Racks of colourful clothing by the shop window, with a Fashion Rebound sign in front." width="450" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/shop-interior-clothing-racks.jpg" data-full="images/gallery/shop-interior-clothing-racks.jpg" data-full-width="900" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/shop-interior-clothing-racks-thumb.jpg" alt="Inside the shop, with long rows of clothing racks and a Ladies Tops sign." width="450" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/racks-of-jeans.jpg" data-full="images/gallery/racks-of-jeans.jpg" data-full-width="900" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/racks-of-jeans-thumb.jpg" alt="Racks of jeans and trousers stretching through the shop." width="450" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/clothing-racks-tops-and-jeans.jpg" data-full="images/gallery/clothing-racks-tops-and-jeans.jpg" data-full-width="900" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/clothing-racks-tops-and-jeans-thumb.jpg" alt="Clothing racks filled with colourful tops and jeans, with a straw hat on a shelf above." width="450" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/lakers-jersey-trainers-jeans-rack.jpg" data-full="images/gallery/lakers-jersey-trainers-jeans-rack.jpg" data-full-width="900" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/lakers-jersey-trainers-jeans-rack-thumb.jpg" alt="A black and yellow Lakers 24 jersey hanging on a rack, with trainers on the shelf above and jeans behind." width="450" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/rack-of-tops-and-t-shirts.jpg" data-full="images/gallery/rack-of-tops-and-t-shirts.jpg" data-full-width="900" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/rack-of-tops-and-t-shirts-thumb.jpg" alt="A long rack of colourful tops and T-shirts, with handbags on a shelf in front." width="450" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/two-rails-of-jeans.jpg" data-full="images/gallery/two-rails-of-jeans.jpg" data-full-width="900" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/two-rails-of-jeans-thumb.jpg" alt="Two rails packed with jeans in shades of blue, black, grey and cream." width="450" height="600" loading="lazy" decoding="async">
-              </a>
-            </li>
-            <li>
-              <a class="gallery-item" href="images/gallery/folded-denim-minis-on-sale.jpg" data-full="images/gallery/folded-denim-minis-on-sale.jpg" data-full-width="900" data-full-height="1200" aria-haspopup="dialog">
-                <img src="images/gallery/folded-denim-minis-on-sale-thumb.jpg" alt="Folded denim mini skirts and jeans stacked by the window, with a Denim minis sale $10 sign." width="450" height="600" loading="lazy" decoding="async">
               </a>
             </li>
           </ul>
@@ -657,8 +644,7 @@
                 <span class="sr-only">(opens in a new tab)</span>
               </a>
             </li>
-            <li><a href="#raffle">Special</a></li>
-            <li><a href="#news">Latest news</a></li>
+              <li><a href="#news">Latest news</a></li>
             <li><a href="#stock">What we stock</a></li>
             <li><a href="#gallery">Gallery</a></li>
             <li><a href="#sales">Sales and loyalty</a></li>
