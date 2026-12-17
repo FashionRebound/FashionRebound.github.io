@@ -1734,3 +1734,55 @@ html.lightbox-open body {
     grid-column: auto;
   }
 }
+
+/* FAS-11 follow-up: welcome box dek lines each on one line; three matching white buttons in one row */
+.dek-line {
+  display: block;
+  white-space: nowrap;
+}
+
+.hero-actions {
+  flex-wrap: nowrap;
+}
+
+.hero-actions .btn,
+.hero-actions .btn.btn-light {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+.hero-actions .btn:hover,
+.hero-actions .btn.btn-light:hover {
+  background: #e7e1d4;
+  border-color: #e7e1d4;
+  color: #000;
+}
+
+.hero-actions .btn:focus-visible {
+  outline: 3px solid var(--oak-bright);
+  outline-offset: 3px;
+}
+
+@media (max-width: 799px) {
+  .hero-panel {
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+  }
+
+  .dek {
+    font-size: clamp(0.7rem, 3.6vw, 1.02rem);
+  }
+
+  .hero-actions {
+    gap: 0.4rem;
+  }
+
+  .hero-actions .btn {
+    min-height: 44px;
+    padding: 0.6rem clamp(0.4rem, 2.2vw, 0.9rem);
+    font-size: clamp(0.66rem, 3.1vw, 0.92rem);
+  }
+}
