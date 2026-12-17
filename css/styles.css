@@ -1736,11 +1736,6 @@ html.lightbox-open body {
 }
 
 /* FAS-11 follow-up: welcome box dek lines each on one line; three matching white buttons in one row */
-.dek-line {
-  display: block;
-  white-space: nowrap;
-}
-
 .hero-actions {
   flex-wrap: nowrap;
 }
@@ -1784,5 +1779,25 @@ html.lightbox-open body {
     min-height: 44px;
     padding: 0.6rem clamp(0.4rem, 2.2vw, 0.9rem);
     font-size: clamp(0.66rem, 3.1vw, 0.92rem);
+  }
+}
+
+/* Welcome box: both dek sentences end to end on one straight line (desktop/tablet) */
+@media (min-width: 600px) {
+  .dek {
+    max-width: none;
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 799px) {
+  .dek {
+    font-size: clamp(0.8rem, 2.35vw, 1.02rem);
+  }
+}
+
+@media (min-width: 800px) and (max-width: 1099px) {
+  .dek {
+    font-size: clamp(0.75rem, 1.6vw, 1.02rem);
   }
 }
