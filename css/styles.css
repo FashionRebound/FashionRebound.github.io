@@ -1739,3 +1739,15 @@ html.lightbox-open body {
     grid-column: auto;
   }
 }
+
+/* Keep "Come in to Bishopdale Court and look through the rails." on one straight line */
+.stock .lede-line {
+  display: block;
+  white-space: nowrap;
+}
+
+@media (max-width: 479px) {
+  .stock .lede-line {
+    font-size: clamp(0.66rem, 3.45vw, 0.98rem);
+  }
+}
