@@ -1658,11 +1658,6 @@ html.lightbox-open body {
   margin-top: 0.25rem;
 }
 
-.stock .lede {
-  margin-top: 0.45rem;
-  font-size: 0.98rem;
-}
-
 .stock-grid {
   margin-top: 1rem;
   gap: 0.6rem;
@@ -1737,17 +1732,5 @@ html.lightbox-open body {
   .stock-grid li:nth-child(n + 4),
   .stock-grid li:last-child {
     grid-column: auto;
-  }
-}
-
-/* Keep "Come in to Bishopdale Court and look through the rails." on one straight line */
-.stock .lede-line {
-  display: block;
-  white-space: nowrap;
-}
-
-@media (max-width: 479px) {
-  .stock .lede-line {
-    font-size: clamp(0.66rem, 3.45vw, 0.98rem);
   }
 }
